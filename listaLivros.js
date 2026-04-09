@@ -1,28 +1,28 @@
 const precosLivros = [
     {
         titulo: "Minecraft", 
-        preco: 64000.00
+        preco: 240
     }, 
     {
         titulo: "fortnite",
-        preco: 67.67
+        preco: 10
         
     }, 
     {
         titulo: "Free Fire",
-        preco: 123.123
+        preco: 400
     }, 
     {
         titulo: "Clash Royale",
-        preco: 10000.00
+        preco: 10000
     },
     {
         titulo: "Subway Surfers",
-        preco: 98765.98765
+        preco: 0
     }, 
     {
         titulo: "Cobrinha",
-        preco: 123456.123456
+        preco: 90
     },
 ];
 
